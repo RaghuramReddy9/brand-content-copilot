@@ -9,7 +9,10 @@ __pycache__/
 .eggs/
 dist/
 build/
-__init__.py/
+__init__.py
+__init__.pyc
+__init__.py\
+
 
 # -------------------------
 # Virtual Environments
