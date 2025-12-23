@@ -1,0 +1,57 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+dist/
+build/
+__init__.py/
+
+# -------------------------
+# Virtual Environments
+# -------------------------
+.venv/
+venv/
+env/
+
+# -------------------------
+# Environment Variables / Secrets
+# -------------------------
+.env
+.env.*
+*.env
+
+# -------------------------
+# Logs & Generated Data
+# -------------------------
+data/logs/
+*.log
+
+# -------------------------
+# Cache / Runtime Artifacts
+# -------------------------
+.cache/
+.mypy_cache/
+.pytest_cache/
+
+# -------------------------
+# Editor / OS
+# -------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Streamlit
+# -------------------------
+.streamlit/secrets.toml
+
+# -------------------------
+# Jupyter (if ever used)
+# -------------------------
+.ipynb_checkpoints/
